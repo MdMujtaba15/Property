@@ -4,7 +4,7 @@
 /* this is the alternate version designed in feb 2022 								*/
 /* march 2022 also brought in cat MDA's, will separate them in calibration below 	*/
 /************************************************************************************/
-
+/*Testing 2 SAS Script 6: Import and Prep Python Output v2 Superfile Fixes*/
 /*
 libname propcurr '/ere/local/shared/actuarial/Modeling/Claims/Resource Capacity/Property Adjuster/Refresh 2025/Data Prep/V5-2025';
 libname src '/ere/local/shared/actuarial/Share/Claims/WPC/Property/2023/Source';
