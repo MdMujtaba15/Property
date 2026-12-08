@@ -1,81 +1,80 @@
-PS A:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining> & 'C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\python.exe' '"a:/Share/Claims/WPC/TESTING 2/WPCv2/wpc-streamlining/main.py"'
 par_dir A:\Share\Claims\WPC\TESTING 2\WPCv2
 grand_dir A:\Share\Claims\WPC\TESTING 2
 path_type network
 Using SAS Config named: remote
-SAS Connection established. Workspace UniqueIdentifier is 3ED10110-D65B-B54F-88CA-B9E83A46A283
+SAS Connection established. Workspace UniqueIdentifier is 0D8FAAF9-19EE-C747-8A06-B1CAD3CBC665
 
 folder_name_path A:\Share\Claims\WPC\TESTING 2\Property V2\2026
-folder_names ['03-18-2026', '04-29-2026', '09-30-2026']
+folder_names ['03-18-2026', '04-29-2026', '09-30-2026', '10-28-2026', '12-28-2026']
 SAS SCRIPTS PATH
 A:\Share\Claims\WPC\TESTING 2\WPC Streamlining Project\Central Scripts Repository\Property V2\Folder Scripts
 {'QlikAdjustments SAS_output.xlsx': False, 'QlikSuperfile_output.xlsx': False}
- 2026-11-25 14:02:20,211 - lob.base - INFO - Prior month Folder Date is : 09-30-2026
- 2026-11-25 14:02:20,214 - lob.base - INFO - --------------------Execution started for script: 1 Combine Hours and Counts Data.sas--------------------
+ 2026-12-08 11:49:50,236 - lob.base - INFO - Prior month Folder Date is : 10-28-2026
+ 2026-12-08 11:49:50,238 - lob.base - INFO - --------------------Execution started for script: 1 Combine Hours and Counts Data.sas--------------------
 
-3                                                          The SAS System                         03:30 Wednesday, November 25, 2026
+3                                                          The SAS System                            01:19 Tuesday, December 8, 2026
 
 10         ;*';*";*/;quit;run;libname propcurr    '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property
-10       ! V2/2026/10-28-2026'  ;;*';*";*/;quit;run;
+10       ! V2/2026/11-25-2026'  ;;*';*";*/;quit;run;
 NOTE: Libref PROPCURR was successfully assigned as follows: 
       Engine:        V9 
-      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/10-28-2026
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026
 
- 2026-11-25 14:02:32,268 - lob.base - INFO - SAS script 1 executed successfully
- 2026-11-25 14:02:32,269 - lob.base - INFO - Output file generated: adjusters_decode2.sas7bdat and hcoutput.sas7bdat
- 2026-11-25 14:02:32,270 - lob.base - INFO - Execution Time: 0 min 12 sec
- 2026-11-25 14:02:32,271 - lob.base - INFO - --------------------Execution ends: 1 Combine Hours and Counts Data.sas--------------------
- 2026-11-25 14:02:32,272 - lob.base - INFO - --------------------Execution started for script: 2 Data Prep - PP.sas--------------------
+ 2026-12-08 11:50:04,999 - lob.base - INFO - SAS script 1 executed successfully
+ 2026-12-08 11:50:05,004 - lob.base - INFO - Output file generated: adjusters_decode2.sas7bdat and hcoutput.sas7bdat
+ 2026-12-08 11:50:05,006 - lob.base - INFO - Execution Time: 0 min 14 sec
+ 2026-12-08 11:50:05,012 - lob.base - INFO - --------------------Execution ends: 1 Combine Hours and Counts Data.sas--------------------
+ 2026-12-08 11:50:05,018 - lob.base - INFO - --------------------Execution started for script: 2 Data Prep - PP.sas--------------------
 
-5                                                          The SAS System                         03:30 Wednesday, November 25, 2026
+5                                                          The SAS System                            01:19 Tuesday, December 8, 2026
 
-223        ;*';*";*/;quit;run;libname propcurr    '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property
-223      ! V2/2026/10-28-2026'  ;;*';*";*/;quit;run;
+249        ;*';*";*/;quit;run;libname propcurr    '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property
+249      ! V2/2026/11-25-2026'  ;;*';*";*/;quit;run;
 NOTE: Libref PROPCURR was successfully assigned as follows: 
       Engine:        V9 
-      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/10-28-2026
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026
 
 
-6                                                          The SAS System                         03:30 Wednesday, November 25, 2026
+6                                                          The SAS System                            01:19 Tuesday, December 8, 2026
 
-224        ;*';*";*/;quit;run;libname src    '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/WPC Streamlining
-224      ! Project/Central Scripts Repository/Property V2/Source'  ;;*';*";*/;quit;run;
+250        ;*';*";*/;quit;run;libname src    '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/WPC Streamlining
+250      ! Project/Central Scripts Repository/Property V2/Source'  ;;*';*";*/;quit;run;
 NOTE: Libref SRC was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/WPC Streamlining Project/Central Scripts 
       Repository/Property V2/Source
 
 
-7                                                          The SAS System                         03:30 Wednesday, November 25, 2026
+7                                                          The SAS System                            01:19 Tuesday, December 8, 2026
 
-225        ;*';*";*/;quit;run;libname home    '/ere/warehouse/homeowners'  ;
+251        ;*';*";*/;quit;run;libname home    '/ere/warehouse/homeowners'  ;
 NOTE: Libref HOME was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/homeowners
-225      !                                                                  ;*';*";*/;quit;run;
+251      !                                                                  ;*';*";*/;quit;run;
 
 
-8                                                          The SAS System                         03:30 Wednesday, November 25, 2026
+8                                                          The SAS System                            01:19 Tuesday, December 8, 2026
 
-226        ;*';*";*/;quit;run;libname addrs XLSX  '/ere/local/shared/actuarial/Share/Claims/WPC/hrisaddr.xlsx'  ;
+252        ;*';*";*/;quit;run;libname addrs XLSX  '/ere/local/shared/actuarial/Share/Claims/WPC/hrisaddr.xlsx'  ;
 NOTE: Libref ADDRS was successfully assigned as follows: 
       Engine:        XLSX 
       Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/hrisaddr.xlsx
-226      !                                                                                                       ;*';*";*/;quit;run;
+252      !                                                                                                       ;*';*";*/;quit;run;
 
- 2026-11-25 14:02:32,419 - lob.base - INFO - Input parameters to the script: {'last_folder': '10-28-2026', 'year': 2026, 'flag': 0, 'output_path_csv': '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/10-28-2026', 'from_dt': "'01NOVEMBER2025'", 'to_dt': "'28OCTOBER2026'"}
- 2026-11-25 15:47:11,915 - lob.base - INFO - Execution Time: 104 min 39 sec
- 2026-11-25 15:47:11,931 - lob.base - INFO - --------------------Execution ends: 2 Data Prep - PP.sas--------------------
- 2026-11-25 15:47:11,933 - lob.base - INFO - --------------------Execution started for script: 3 Data Prep - CP.sas--------------------
+ 2026-12-08 11:50:05,696 - lob.base - INFO - Input parameters to the script: {'last_folder': '11-25-2026', 'year': 2026, 'flag': 0, 'output_path_csv': '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026', 'from_dt': "'01DECEMBER2025'", 'to_dt': "'25NOVEMBER2026'"}
+ 2026-12-08 14:25:08,886 - lob.base - INFO - Execution Time: 155 min 3 sec
+ 2026-12-08 14:25:08,919 - lob.base - INFO - --------------------Execution ends: 2 Data Prep - PP.sas--------------------
+ 2026-12-08 14:25:08,922 - lob.base - INFO - --------------------Execution started for script: 3 Data Prep - CP.sas--------------------
 
-16                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+16                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref PROPCURR was successfully assigned as follows: 
       Engine:        V9 
-      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/10-28-2026
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026
 
 
-17                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+17                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref SRC was successfully assigned as follows: 
       Engine:        V9 
@@ -83,61 +82,163 @@ NOTE: Libref SRC was successfully assigned as follows:
       Repository/Property V2/Source
 
 
-18                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+18                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref HOME was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/homeowners
 
 
-19                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+19                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref ESB was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/eriesecurebusiness
 
 
-20                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+20                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref FSG was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/fivestar
 
 
-21                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+21                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref UFX was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/ultraflex
 
 
-22                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+22                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref UPP was successfully assigned as follows: 
       Engine:        V9 
       Physical Name: /ere/warehouse/ultrapackplus
 
 
-23                                                         The SAS System                         03:30 Wednesday, November 25, 2026
+23                                                         The SAS System                            01:19 Tuesday, December 8, 2026
 
 NOTE: Libref ADDRS was successfully assigned as follows: 
       Engine:        XLSX 
       Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/hrisaddr.xlsx
 
- 2026-11-25 15:47:12,721 - lob.base - INFO - Input parameters to the script: {'last_folder': '10-28-2026', 'year': 2026, 'flag': 0, 'output_path_csv': '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/10-28-2026', 'from_dt': "'01NOVEMBER2025'", 'to_dt': "'28OCTOBER2026'"}
- 2026-11-25 16:42:54,647 - lob.base - ERROR - Traceback (most recent call last):
+ 2026-12-08 14:25:09,182 - lob.base - INFO - Input parameters to the script: {'last_folder': '11-25-2026', 'year': 2026, 'flag': 0, 'output_path_csv': '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026', 'from_dt': "'01DECEMBER2025'", 'to_dt': "'25NOVEMBER2026'"}
+ 2026-12-08 16:12:20,018 - lob.base - INFO - SAS script 3 executed successfully
+ 2026-12-08 16:12:20,022 - lob.base - INFO - Output file generated: CB_text_CP.csv
+ 2026-12-08 16:12:20,024 - lob.base - INFO - Execution Time: 107 min 11 sec
+ 2026-12-08 16:12:20,025 - lob.base - INFO - --------------------Execution ends: 3 Data Prep - CP.sas--------------------
+ 2026-12-08 16:12:20,032 - lob.base - INFO - --------------------Execution started for script: 4 Dwelling Total Loss - Recursive.sas--------------------
+
+25                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref PROPCURR was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026
+
+
+26                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref SRC was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/WPC Streamlining Project/Central Scripts 
+      Repository/Property V2/Source
+
+
+27                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref HOME was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/warehouse/homeowners
+
+
+28                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref USERS was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/local/shared/claims/Claims Analytics/Datasets/ECC_Users
+
+
+29                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref ESB was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/warehouse/eriesecurebusiness
+
+
+30                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref FSG was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/warehouse/fivestar
+
+
+31                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref UFX was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/warehouse/ultraflex
+
+
+32                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref UPP was successfully assigned as follows: 
+      Engine:        V9 
+      Physical Name: /ere/warehouse/ultrapackplus
+
+
+33                                                         The SAS System                            01:19 Tuesday, December 8, 2026
+
+NOTE: Libref ADDRS was successfully assigned as follows: 
+      Engine:        XLSX 
+      Physical Name: /ere/local/shared/actuarial/Share/Claims/WPC/hrisaddr.xlsx
+
+ 2026-12-08 16:12:20,535 - lob.base - INFO - Input parameters to the script: {'last_folder': '11-25-2026', 'year': 2026, 'flag': 0, 'output_path_csv': '/ere/local/shared/actuarial/Share/Claims/WPC/TESTING 2/Property V2/2026/11-25-2026', 'from_dt': "'01DECEMBER2025'", 'to_dt': "'25NOV2026'"}
+ 2026-12-08 17:30:19,955 - lob.base - INFO - SAS script 4 executed successfully
+ 2026-12-08 17:30:19,958 - lob.base - INFO - Output file generated: Dwelling Total Loss Compliance.csv
+ 2026-12-08 17:30:19,968 - lob.base - INFO - Execution Time: 77 min 59 sec
+ 2026-12-08 17:30:19,971 - lob.base - INFO - --------------------Execution ends: 4 Dwelling Total Loss - Recursive.sas--------------------
+ 2026-12-08 17:30:19,972 - lob.base - INFO - --------------------Execution started for script: 5 Text Mining and Scoring.exe--------------------
+ 2026-12-08 17:30:19,996 - lob.base - INFO - Fetching Data - CB_text_PP.csv
+ 2026-12-08 17:30:33,433 - lob.base - INFO - CB_text_PP read successful
+ 2026-12-08 17:30:33,434 - lob.base - INFO - Fetching Data - CB_text_CP.csv
+ 2026-12-08 17:30:34,772 - lob.base - INFO - CB_text_CP read successful
+<unknown>:2: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+<unknown>:1: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+ 2026-12-08 17:30:36,193 - lob.base - ERROR - Traceback (most recent call last):
   File "a:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining\utils.py", line 53, in inner
     func(self, *args, **kwargs)
     ~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "a:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining\lob\property.py", line 1166, in step_3
-    results_dict = self.sas_client.submit(code)
-  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\saspy\sasbase.py", line 978, in submit
-    ll = self._io.submit(code, results, prompt, undo=printto, cancel=True, **kwargs)
-  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\saspy\sasiocom.py", line 482, in submit
-    self._asubmit(RESET + macro_declare + code + RESET, results)
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\saspy\sasiocom.py", line 463, in _asubmit
-    self.workspace.LanguageService.Submit(full_code)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "<COMObject <unknown>>", line 2, in Submit
-pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147417848), None)
+  File "a:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining\lob\property.py", line 1279, in step_5
+    df2["TEXT1"] = df2["TEXT1"].apply(
+                   ~~~~~~~~~~~~~~~~~~^
+        lambda txt: self.remove_string_special_characters(txt)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 5084, in apply
+    ).apply()
+      ~~~~~^^
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\apply.py", line 1520, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\apply.py", line 1578, in apply_standard
+    mapped = obj._map_values(mapper=curried)
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\base.py", line 1020, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\arrays\base.py", line 2745, in map
+    return map_array(self, mapper, na_action=na_action)
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\algorithms.py", line 1715, in map_array
+    return lib.map_infer(values, mapper)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3071, in pandas._libs.lib.map_infer
+  File "a:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining\lob\property.py", line 1280, in <lambda>
+    lambda txt: self.remove_string_special_characters(txt)
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "a:\Share\Claims\WPC\TESTING 2\WPCv2\wpc-streamlining\lob\property.py", line 960, in remove_string_special_characters
+    stripped = re.sub("[^a-zA-z\s]", " ", s)
+  File "C:\Users\XH787\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'float'
